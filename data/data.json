@@ -4,7 +4,7 @@
     "company": "Taiwan Semiconductor Manufacturing Company Limited",
     "ticker_tw": "2330.TW",
     "ticker_us": "TSM",
-    "generated_at": "2026-12-06T10:49:36+08:00",
+    "generated_at": "2026-12-07T10:55:14+08:00",
     "timezone": "Asia/Taipei",
     "monitoring_window": {
       "start": "2026-05-19",
@@ -21,7 +21,7 @@
       "twse_stock_code": "2330"
     },
     "last_pipeline_run": {
-      "ran_at": "2026-12-06T10:50:49+08:00",
+      "ran_at": "2026-12-07T10:56:15+08:00",
       "log": [
         "Yahoo Finance updated for 2330.TW",
         "TWSE T86 institutional trading history updated for 2330",
@@ -99,23 +99,18 @@
     "one_year_low": 1065,
     "pe_ratio": 31.06,
     "yahoo_finance": {
-      "as_of": "2026-12-06T10:49:36+08:00",
+      "as_of": "2026-12-07T10:55:14+08:00",
       "ticker": "2330.TW",
       "daily": {
         "symbol": "2330.TW",
         "currency": "TWD",
         "exchange_name": "TAI",
         "instrument_type": "EQUITY",
-        "regular_market_price": 2260.0,
+        "regular_market_price": 2195.0,
         "previous_close": 2280.0,
         "range": "5d",
         "interval": "1d",
         "points": [
-          {
-            "datetime": "2026-11-30T09:00:00+08:00",
-            "close": 2280.0,
-            "volume": 57542449
-          },
           {
             "datetime": "2026-12-01T09:00:00+08:00",
             "close": 2280.0,
@@ -135,294 +130,129 @@
             "datetime": "2026-12-04T09:00:00+08:00",
             "close": 2260.0,
             "volume": 26863958
+          },
+          {
+            "datetime": "2026-12-07T09:00:00+08:00",
+            "close": 2195.0,
+            "volume": 15957681
           }
         ],
         "source_url": "https://finance.yahoo.com/quote/2330.TW",
-        "retrieved_at": "2026-12-06T10:49:36+08:00"
+        "retrieved_at": "2026-12-07T10:55:14+08:00"
       },
       "intraday": {
         "symbol": "2330.TW",
         "currency": "TWD",
         "exchange_name": "TAI",
         "instrument_type": "EQUITY",
-        "regular_market_price": 2260.0,
-        "previous_close": 2315.0,
+        "regular_market_price": 2195.0,
+        "previous_close": 2260.0,
         "range": "1d",
         "interval": "5m",
         "points": [
           {
-            "datetime": "2026-12-04T09:00:00+08:00",
-            "close": 2325.0,
-            "volume": 0
+            "datetime": "2026-12-07T09:00:00+08:00",
+            "close": 2195.0,
+            "volume": 2432565
           },
           {
-            "datetime": "2026-12-04T09:05:00+08:00",
-            "close": 2320.0,
-            "volume": 294000
+            "datetime": "2026-12-07T09:05:00+08:00",
+            "close": 2185.0,
+            "volume": 1355936
           },
           {
-            "datetime": "2026-12-04T09:10:00+08:00",
-            "close": 2320.0,
-            "volume": 632445
+            "datetime": "2026-12-07T09:10:00+08:00",
+            "close": 2180.0,
+            "volume": 1960194
           },
           {
-            "datetime": "2026-12-04T09:15:00+08:00",
-            "close": 2310.0,
-            "volume": 842596
+            "datetime": "2026-12-07T09:15:00+08:00",
+            "close": 2180.0,
+            "volume": 895574
           },
           {
-            "datetime": "2026-12-04T09:20:00+08:00",
-            "close": 2310.0,
-            "volume": 185908
+            "datetime": "2026-12-07T09:20:00+08:00",
+            "close": 2170.0,
+            "volume": 901876
           },
           {
-            "datetime": "2026-12-04T09:25:00+08:00",
-            "close": 2315.0,
-            "volume": 445661
+            "datetime": "2026-12-07T09:25:00+08:00",
+            "close": 2180.0,
+            "volume": 593013
           },
           {
-            "datetime": "2026-12-04T09:30:00+08:00",
-            "close": 2310.0,
-            "volume": 275278
+            "datetime": "2026-12-07T09:30:00+08:00",
+            "close": 2195.0,
+            "volume": 1229529
           },
           {
-            "datetime": "2026-12-04T09:35:00+08:00",
-            "close": 2305.0,
-            "volume": 317154
+            "datetime": "2026-12-07T09:35:00+08:00",
+            "close": 2195.0,
+            "volume": 438669
           },
           {
-            "datetime": "2026-12-04T09:40:00+08:00",
-            "close": 2315.0,
-            "volume": 446964
+            "datetime": "2026-12-07T09:40:00+08:00",
+            "close": 2185.0,
+            "volume": 393667
           },
           {
-            "datetime": "2026-12-04T09:45:00+08:00",
-            "close": 2310.0,
-            "volume": 556148
+            "datetime": "2026-12-07T09:45:00+08:00",
+            "close": 2180.0,
+            "volume": 249644
           },
           {
-            "datetime": "2026-12-04T09:50:00+08:00",
-            "close": 2315.0,
-            "volume": 424250
+            "datetime": "2026-12-07T09:50:00+08:00",
+            "close": 2185.0,
+            "volume": 212733
           },
           {
-            "datetime": "2026-12-04T09:55:00+08:00",
-            "close": 2315.0,
-            "volume": 135401
+            "datetime": "2026-12-07T09:55:00+08:00",
+            "close": 2190.0,
+            "volume": 394975
           },
           {
-            "datetime": "2026-12-04T10:00:00+08:00",
-            "close": 2315.0,
-            "volume": 99472
+            "datetime": "2026-12-07T10:00:00+08:00",
+            "close": 2195.0,
+            "volume": 543556
           },
           {
-            "datetime": "2026-12-04T10:05:00+08:00",
-            "close": 2315.0,
-            "volume": 69741
+            "datetime": "2026-12-07T10:05:00+08:00",
+            "close": 2195.0,
+            "volume": 311389
           },
           {
-            "datetime": "2026-12-04T10:10:00+08:00",
-            "close": 2305.0,
-            "volume": 330935
+            "datetime": "2026-12-07T10:10:00+08:00",
+            "close": 2200.0,
+            "volume": 761578
           },
           {
-            "datetime": "2026-12-04T10:15:00+08:00",
-            "close": 2300.0,
-            "volume": 811280
+            "datetime": "2026-12-07T10:15:00+08:00",
+            "close": 2200.0,
+            "volume": 313072
           },
           {
-            "datetime": "2026-12-04T10:20:00+08:00",
-            "close": 2295.0,
-            "volume": 263984
+            "datetime": "2026-12-07T10:20:00+08:00",
+            "close": 2205.0,
+            "volume": 108806
           },
           {
-            "datetime": "2026-12-04T10:25:00+08:00",
-            "close": 2295.0,
-            "volume": 398674
+            "datetime": "2026-12-07T10:25:00+08:00",
+            "close": 2200.0,
+            "volume": 89977
           },
           {
-            "datetime": "2026-12-04T10:30:00+08:00",
-            "close": 2295.0,
-            "volume": 206135
+            "datetime": "2026-12-07T10:30:00+08:00",
+            "close": 2195.0,
+            "volume": 399856
           },
           {
-            "datetime": "2026-12-04T10:35:00+08:00",
-            "close": 2290.0,
-            "volume": 326067
-          },
-          {
-            "datetime": "2026-12-04T10:40:00+08:00",
-            "close": 2280.0,
-            "volume": 822826
-          },
-          {
-            "datetime": "2026-12-04T10:45:00+08:00",
-            "close": 2275.0,
-            "volume": 474525
-          },
-          {
-            "datetime": "2026-12-04T10:50:00+08:00",
-            "close": 2280.0,
-            "volume": 484762
-          },
-          {
-            "datetime": "2026-12-04T10:55:00+08:00",
-            "close": 2270.0,
-            "volume": 354784
-          },
-          {
-            "datetime": "2026-12-04T11:00:00+08:00",
-            "close": 2285.0,
-            "volume": 316156
-          },
-          {
-            "datetime": "2026-12-04T11:05:00+08:00",
-            "close": 2285.0,
-            "volume": 390204
-          },
-          {
-            "datetime": "2026-12-04T11:10:00+08:00",
-            "close": 2285.0,
-            "volume": 214563
-          },
-          {
-            "datetime": "2026-12-04T11:15:00+08:00",
-            "close": 2280.0,
-            "volume": 518879
-          },
-          {
-            "datetime": "2026-12-04T11:20:00+08:00",
-            "close": 2280.0,
-            "volume": 578135
-          },
-          {
-            "datetime": "2026-12-04T11:25:00+08:00",
-            "close": 2280.0,
-            "volume": 666917
-          },
-          {
-            "datetime": "2026-12-04T11:30:00+08:00",
-            "close": 2285.0,
-            "volume": 395417
-          },
-          {
-            "datetime": "2026-12-04T11:35:00+08:00",
-            "close": 2285.0,
-            "volume": 421947
-          },
-          {
-            "datetime": "2026-12-04T11:40:00+08:00",
-            "close": 2285.0,
-            "volume": 249917
-          },
-          {
-            "datetime": "2026-12-04T11:45:00+08:00",
-            "close": 2285.0,
-            "volume": 381684
-          },
-          {
-            "datetime": "2026-12-04T11:50:00+08:00",
-            "close": 2280.0,
-            "volume": 398272
-          },
-          {
-            "datetime": "2026-12-04T11:55:00+08:00",
-            "close": 2275.0,
-            "volume": 273614
-          },
-          {
-            "datetime": "2026-12-04T12:00:00+08:00",
-            "close": 2285.0,
-            "volume": 365209
-          },
-          {
-            "datetime": "2026-12-04T12:05:00+08:00",
-            "close": 2280.0,
-            "volume": 239923
-          },
-          {
-            "datetime": "2026-12-04T12:10:00+08:00",
-            "close": 2280.0,
-            "volume": 237220
-          },
-          {
-            "datetime": "2026-12-04T12:15:00+08:00",
-            "close": 2275.0,
-            "volume": 158773
-          },
-          {
-            "datetime": "2026-12-04T12:20:00+08:00",
-            "close": 2280.0,
-            "volume": 171044
-          },
-          {
-            "datetime": "2026-12-04T12:25:00+08:00",
-            "close": 2280.0,
-            "volume": 264159
-          },
-          {
-            "datetime": "2026-12-04T12:30:00+08:00",
-            "close": 2280.0,
-            "volume": 307933
-          },
-          {
-            "datetime": "2026-12-04T12:35:00+08:00",
-            "close": 2280.0,
-            "volume": 225346
-          },
-          {
-            "datetime": "2026-12-04T12:40:00+08:00",
-            "close": 2280.0,
-            "volume": 224023
-          },
-          {
-            "datetime": "2026-12-04T12:45:00+08:00",
-            "close": 2280.0,
-            "volume": 185051
-          },
-          {
-            "datetime": "2026-12-04T12:50:00+08:00",
-            "close": 2280.0,
-            "volume": 257976
-          },
-          {
-            "datetime": "2026-12-04T12:55:00+08:00",
-            "close": 2275.0,
-            "volume": 515482
-          },
-          {
-            "datetime": "2026-12-04T13:00:00+08:00",
-            "close": 2270.0,
-            "volume": 487125
-          },
-          {
-            "datetime": "2026-12-04T13:05:00+08:00",
-            "close": 2270.0,
-            "volume": 382079
-          },
-          {
-            "datetime": "2026-12-04T13:10:00+08:00",
-            "close": 2265.0,
-            "volume": 557018
-          },
-          {
-            "datetime": "2026-12-04T13:15:00+08:00",
-            "close": 2265.0,
-            "volume": 416317
-          },
-          {
-            "datetime": "2026-12-04T13:20:00+08:00",
-            "close": 2255.0,
-            "volume": 1153961
-          },
-          {
-            "datetime": "2026-12-04T13:30:00+08:00",
-            "close": 2260.0,
+            "datetime": "2026-12-07T10:35:11+08:00",
+            "close": 2195.0,
             "volume": 0
           }
         ],
         "source_url": "https://finance.yahoo.com/quote/2330.TW",
-        "retrieved_at": "2026-12-06T10:49:36+08:00"
+        "retrieved_at": "2026-12-07T10:55:14+08:00"
       }
     },
     "institutional_trading": {
@@ -447,7 +277,7 @@
       "total_net": -7818931,
       "source_id": "SRC_TWSE_T86",
       "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-      "retrieved_at": "2026-12-06T10:49:42+08:00"
+      "retrieved_at": "2026-12-07T10:55:20+08:00"
     },
     "institutional_trading_history": [
       {
@@ -472,7 +302,7 @@
         "total_net": -7818931,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:49:42+08:00"
+        "retrieved_at": "2026-12-07T10:55:20+08:00"
       },
       {
         "as_of": "20261203",
@@ -496,7 +326,7 @@
         "total_net": -1041311,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:49:43+08:00"
+        "retrieved_at": "2026-12-07T10:55:21+08:00"
       },
       {
         "as_of": "20261202",
@@ -520,7 +350,7 @@
         "total_net": 5422340,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:49:45+08:00"
+        "retrieved_at": "2026-12-07T10:55:22+08:00"
       },
       {
         "as_of": "20261201",
@@ -544,7 +374,7 @@
         "total_net": -1453504,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:49:48+08:00"
+        "retrieved_at": "2026-12-07T10:55:24+08:00"
       },
       {
         "as_of": "20261130",
@@ -568,7 +398,7 @@
         "total_net": 5101731,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:49:49+08:00"
+        "retrieved_at": "2026-12-07T10:55:25+08:00"
       },
       {
         "as_of": "20261127",
@@ -592,7 +422,7 @@
         "total_net": -7206085,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261127&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:49:54+08:00"
+        "retrieved_at": "2026-12-07T10:55:28+08:00"
       },
       {
         "as_of": "20261126",
@@ -616,7 +446,7 @@
         "total_net": -15496623,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261126&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:49:57+08:00"
+        "retrieved_at": "2026-12-07T10:55:29+08:00"
       },
       {
         "as_of": "20261125",
@@ -640,7 +470,7 @@
         "total_net": -22619147,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261125&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:00+08:00"
+        "retrieved_at": "2026-12-07T10:55:31+08:00"
       },
       {
         "as_of": "20261124",
@@ -664,7 +494,7 @@
         "total_net": -2792088,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261124&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:03+08:00"
+        "retrieved_at": "2026-12-07T10:55:32+08:00"
       },
       {
         "as_of": "20261123",
@@ -688,7 +518,7 @@
         "total_net": -7079553,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261123&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:05+08:00"
+        "retrieved_at": "2026-12-07T10:55:33+08:00"
       },
       {
         "as_of": "20261120",
@@ -712,7 +542,7 @@
         "total_net": -10901229,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261120&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:12+08:00"
+        "retrieved_at": "2026-12-07T10:55:40+08:00"
       },
       {
         "as_of": "20261119",
@@ -736,7 +566,7 @@
         "total_net": -2503899,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261119&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:15+08:00"
+        "retrieved_at": "2026-12-07T10:55:45+08:00"
       },
       {
         "as_of": "20261118",
@@ -760,7 +590,7 @@
         "total_net": -6884894,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261118&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:17+08:00"
+        "retrieved_at": "2026-12-07T10:55:48+08:00"
       },
       {
         "as_of": "20261117",
@@ -784,7 +614,7 @@
         "total_net": -5505294,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261117&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:20+08:00"
+        "retrieved_at": "2026-12-07T10:55:49+08:00"
       },
       {
         "as_of": "20261116",
@@ -808,7 +638,7 @@
         "total_net": -7683986,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261116&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:22+08:00"
+        "retrieved_at": "2026-12-07T10:55:50+08:00"
       },
       {
         "as_of": "20261113",
@@ -832,7 +662,7 @@
         "total_net": 743613,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261113&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:28+08:00"
+        "retrieved_at": "2026-12-07T10:55:55+08:00"
       },
       {
         "as_of": "20261112",
@@ -856,7 +686,7 @@
         "total_net": -4345515,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261112&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:30+08:00"
+        "retrieved_at": "2026-12-07T10:55:57+08:00"
       },
       {
         "as_of": "20261111",
@@ -880,7 +710,7 @@
         "total_net": 8572490,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261111&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:33+08:00"
+        "retrieved_at": "2026-12-07T10:56:01+08:00"
       },
       {
         "as_of": "20261110",
@@ -904,7 +734,7 @@
         "total_net": -3313907,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261110&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:35+08:00"
+        "retrieved_at": "2026-12-07T10:56:03+08:00"
       },
       {
         "as_of": "20261109",
@@ -928,7 +758,7 @@
         "total_net": -5694748,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261109&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-06T10:50:37+08:00"
+        "retrieved_at": "2026-12-07T10:56:04+08:00"
       }
     ],
     "institutional_trading_summary": {
@@ -947,7 +777,7 @@
         "direction": "sell",
         "days": 2
       },
-      "retrieved_at": "2026-12-06T10:50:37+08:00"
+      "retrieved_at": "2026-12-07T10:56:04+08:00"
     }
   },
   "financials": {
@@ -2076,28 +1906,28 @@
       "name": "TWSE 三大法人買賣超日報",
       "type": "public_stock_price",
       "url": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
-      "retrieved_at": "2026-12-06"
+      "retrieved_at": "2026-12-07"
     },
     {
       "id": "SRC_MOPS_T05ST01",
       "name": "MOPS 歷史重大訊息",
       "type": "official_mops",
       "url": "https://mops.twse.com.tw/mops/web/t05st01",
-      "retrieved_at": "2026-12-06"
+      "retrieved_at": "2026-12-07"
     },
     {
       "id": "SRC_TSMC_MONTHLY_REVENUE",
       "name": "TSMC Investor Relations - Monthly Revenue",
       "type": "official",
       "url": "https://investor.tsmc.com/english/monthly-revenue",
-      "retrieved_at": "2026-12-06"
+      "retrieved_at": "2026-12-07"
     },
     {
       "id": "SRC_SHEET_a40af467b8",
       "name": "MOPS 人工登錄重大訊息",
       "type": "google_sheet_mops",
       "url": "https://mops.twse.com.tw/mops/#/web/t05st01",
-      "retrieved_at": "2026-12-06"
+      "retrieved_at": "2026-12-07"
     }
   ],
   "mops_material_info": {
@@ -2215,7 +2045,7 @@
     ],
     "source_id": "SRC_MOPS_T05ST01",
     "source_url": "https://mops.twse.com.tw/mops/web/t05st01",
-    "retrieved_at": "2026-12-06T10:50:48+08:00",
+    "retrieved_at": "2026-12-07T10:56:13+08:00",
     "entry_mode": "google_sheet_manual",
     "error": ""
   }
