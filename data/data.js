@@ -4,7 +4,7 @@ window.TSMC_DASHBOARD_DATA = {
     "company": "Taiwan Semiconductor Manufacturing Company Limited",
     "ticker_tw": "2330.TW",
     "ticker_us": "TSM",
-    "generated_at": "2026-12-12T19:33:05+08:00",
+    "generated_at": "2026-12-13T17:18:45+08:00",
     "timezone": "Asia/Taipei",
     "monitoring_window": {
       "start": "2026-05-19",
@@ -21,11 +21,11 @@ window.TSMC_DASHBOARD_DATA = {
       "twse_stock_code": "2330"
     },
     "last_pipeline_run": {
-      "ran_at": "2026-12-12T19:34:06+08:00",
+      "ran_at": "2026-12-13T17:19:37+08:00",
       "log": [
         "Yahoo Finance updated for 2330.TW",
         "TWSE T86 institutional trading history updated for 2330",
-        "TSMC monthly revenue history skipped: HTTP Error 403: Forbidden",
+        "TSMC monthly revenue history rows: 24",
         "MOPS material info skipped: 115/12: MOPS security block | 115/10: MOPS security block | 115/09: MOPS security block",
         "Google Sheet events merged: 0",
         "Google Sheet MOPS events merged: 20",
@@ -99,7 +99,7 @@ window.TSMC_DASHBOARD_DATA = {
     "one_year_low": 1065,
     "pe_ratio": 31.06,
     "yahoo_finance": {
-      "as_of": "2026-12-12T19:33:05+08:00",
+      "as_of": "2026-12-13T17:18:45+08:00",
       "ticker": "2330.TW",
       "daily": {
         "symbol": "2330.TW",
@@ -138,7 +138,7 @@ window.TSMC_DASHBOARD_DATA = {
           }
         ],
         "source_url": "https://finance.yahoo.com/quote/2330.TW",
-        "retrieved_at": "2026-12-12T19:33:05+08:00"
+        "retrieved_at": "2026-12-13T17:18:45+08:00"
       },
       "intraday": {
         "symbol": "2330.TW",
@@ -422,7 +422,7 @@ window.TSMC_DASHBOARD_DATA = {
           }
         ],
         "source_url": "https://finance.yahoo.com/quote/2330.TW",
-        "retrieved_at": "2026-12-12T19:33:05+08:00"
+        "retrieved_at": "2026-12-13T17:18:45+08:00"
       }
     },
     "institutional_trading": {
@@ -447,7 +447,7 @@ window.TSMC_DASHBOARD_DATA = {
       "total_net": -7291630,
       "source_id": "SRC_TWSE_T86",
       "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261211&selectType=ALLBUT0999&response=json",
-      "retrieved_at": "2026-12-12T19:33:08+08:00"
+      "retrieved_at": "2026-12-13T17:18:47+08:00"
     },
     "institutional_trading_history": [
       {
@@ -472,7 +472,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -7291630,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261211&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:08+08:00"
+        "retrieved_at": "2026-12-13T17:18:47+08:00"
       },
       {
         "as_of": "20261210",
@@ -496,7 +496,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -5112736,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:09+08:00"
+        "retrieved_at": "2026-12-13T17:18:47+08:00"
       },
       {
         "as_of": "20261209",
@@ -520,7 +520,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -3531163,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:11+08:00"
+        "retrieved_at": "2026-12-13T17:18:48+08:00"
       },
       {
         "as_of": "20261208",
@@ -544,7 +544,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -10599383,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:12+08:00"
+        "retrieved_at": "2026-12-13T17:18:48+08:00"
       },
       {
         "as_of": "20261207",
@@ -568,7 +568,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -6105507,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:13+08:00"
+        "retrieved_at": "2026-12-13T17:18:50+08:00"
       },
       {
         "as_of": "20261204",
@@ -592,7 +592,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -7818931,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:17+08:00"
+        "retrieved_at": "2026-12-13T17:18:53+08:00"
       },
       {
         "as_of": "20261203",
@@ -616,7 +616,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -1041311,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:20+08:00"
+        "retrieved_at": "2026-12-13T17:18:54+08:00"
       },
       {
         "as_of": "20261202",
@@ -640,7 +640,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": 5422340,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:22+08:00"
+        "retrieved_at": "2026-12-13T17:18:56+08:00"
       },
       {
         "as_of": "20261201",
@@ -664,7 +664,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -1453504,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:24+08:00"
+        "retrieved_at": "2026-12-13T17:18:58+08:00"
       },
       {
         "as_of": "20261130",
@@ -688,7 +688,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": 5101731,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:27+08:00"
+        "retrieved_at": "2026-12-13T17:19:00+08:00"
       },
       {
         "as_of": "20261127",
@@ -712,7 +712,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -7206085,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261127&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:32+08:00"
+        "retrieved_at": "2026-12-13T17:19:03+08:00"
       },
       {
         "as_of": "20261126",
@@ -736,7 +736,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -15496623,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261126&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:35+08:00"
+        "retrieved_at": "2026-12-13T17:19:04+08:00"
       },
       {
         "as_of": "20261125",
@@ -760,7 +760,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -22619147,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261125&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:38+08:00"
+        "retrieved_at": "2026-12-13T17:19:06+08:00"
       },
       {
         "as_of": "20261124",
@@ -784,7 +784,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -2792088,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261124&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:40+08:00"
+        "retrieved_at": "2026-12-13T17:19:07+08:00"
       },
       {
         "as_of": "20261123",
@@ -808,7 +808,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -7079553,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261123&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:42+08:00"
+        "retrieved_at": "2026-12-13T17:19:09+08:00"
       },
       {
         "as_of": "20261120",
@@ -832,7 +832,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -10901229,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261120&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:46+08:00"
+        "retrieved_at": "2026-12-13T17:19:12+08:00"
       },
       {
         "as_of": "20261119",
@@ -856,7 +856,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -2503899,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261119&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:49+08:00"
+        "retrieved_at": "2026-12-13T17:19:14+08:00"
       },
       {
         "as_of": "20261118",
@@ -880,7 +880,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -6884894,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261118&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:50+08:00"
+        "retrieved_at": "2026-12-13T17:19:15+08:00"
       },
       {
         "as_of": "20261117",
@@ -904,7 +904,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -5505294,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261117&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:51+08:00"
+        "retrieved_at": "2026-12-13T17:19:17+08:00"
       },
       {
         "as_of": "20261116",
@@ -928,7 +928,7 @@ window.TSMC_DASHBOARD_DATA = {
         "total_net": -7683986,
         "source_id": "SRC_TWSE_T86",
         "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261116&selectType=ALLBUT0999&response=json",
-        "retrieved_at": "2026-12-12T19:33:54+08:00"
+        "retrieved_at": "2026-12-13T17:19:19+08:00"
       }
     ],
     "institutional_trading_summary": {
@@ -947,76 +947,20 @@ window.TSMC_DASHBOARD_DATA = {
         "direction": "sell",
         "days": 7
       },
-      "retrieved_at": "2026-12-12T19:33:54+08:00"
+      "retrieved_at": "2026-12-13T17:19:19+08:00"
     }
   },
   "financials": {
     "monthly_revenue": {
       "status": "latest_available",
-      "latest_month": "2026-04",
-      "revenue_twd_billion": 410.726,
-      "mom_percent": -1.1,
-      "yoy_percent": 17.5,
+      "latest_month": "2026-11",
+      "revenue_twd_billion": 561.907,
+      "mom_percent": -4.3,
+      "yoy_percent": 63.5,
       "ytd_months": "2026-01 to 2026-04",
       "ytd_revenue_twd_billion": 1544.829,
       "ytd_yoy_percent": 29.9,
       "monthly_series_twd_billion": [
-        {
-          "month": "2024-05",
-          "revenue": 229.62,
-          "revenue_twd_million": 229620,
-          "yoy_percent": 30.1,
-          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
-          "mom_percent": -2.7
-        },
-        {
-          "month": "2024-06",
-          "revenue": 207.869,
-          "revenue_twd_million": 207869,
-          "yoy_percent": 32.9,
-          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
-          "mom_percent": -9.5
-        },
-        {
-          "month": "2024-07",
-          "revenue": 256.953,
-          "revenue_twd_million": 256953,
-          "yoy_percent": 44.7,
-          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
-          "mom_percent": 23.6
-        },
-        {
-          "month": "2024-08",
-          "revenue": 250.866,
-          "revenue_twd_million": 250866,
-          "yoy_percent": 33.0,
-          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
-          "mom_percent": -2.4
-        },
-        {
-          "month": "2024-09",
-          "revenue": 251.873,
-          "revenue_twd_million": 251873,
-          "yoy_percent": 39.6,
-          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
-          "mom_percent": 0.4
-        },
-        {
-          "month": "2024-10",
-          "revenue": 314.24,
-          "revenue_twd_million": 314240,
-          "yoy_percent": 29.2,
-          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
-          "mom_percent": 24.8
-        },
-        {
-          "month": "2024-11",
-          "revenue": 276.058,
-          "revenue_twd_million": 276058,
-          "yoy_percent": 34.0,
-          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
-          "mom_percent": -12.2
-        },
         {
           "month": "2024-12",
           "revenue": 278.163,
@@ -1152,6 +1096,62 @@ window.TSMC_DASHBOARD_DATA = {
           "yoy_percent": 17.5,
           "source_id": "SRC_TSMC_MONTHLY_REVENUE",
           "mom_percent": -1.1
+        },
+        {
+          "month": "2026-05",
+          "revenue": 416.975,
+          "revenue_twd_million": 416975,
+          "yoy_percent": 30.1,
+          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
+          "mom_percent": 1.5
+        },
+        {
+          "month": "2026-06",
+          "revenue": 442.68,
+          "revenue_twd_million": 442680,
+          "yoy_percent": 67.9,
+          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
+          "mom_percent": 6.2
+        },
+        {
+          "month": "2026-07",
+          "revenue": 467.58,
+          "revenue_twd_million": 467580,
+          "yoy_percent": 44.7,
+          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
+          "mom_percent": 5.6
+        },
+        {
+          "month": "2026-08",
+          "revenue": 514.806,
+          "revenue_twd_million": 514806,
+          "yoy_percent": 53.3,
+          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
+          "mom_percent": 10.1
+        },
+        {
+          "month": "2026-09",
+          "revenue": 511.857,
+          "revenue_twd_million": 511857,
+          "yoy_percent": 54.6,
+          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
+          "mom_percent": -0.6
+        },
+        {
+          "month": "2026-10",
+          "revenue": 586.89,
+          "revenue_twd_million": 586890,
+          "yoy_percent": 59.7,
+          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
+          "mom_percent": 14.7
+        },
+        {
+          "month": "2026-11",
+          "revenue": 561.907,
+          "revenue_twd_million": 561907,
+          "yoy_percent": 63.5,
+          "source_id": "SRC_TSMC_MONTHLY_REVENUE",
+          "mom_percent": -4.3
         }
       ],
       "source_ids": [
@@ -1160,7 +1160,7 @@ window.TSMC_DASHBOARD_DATA = {
         "SRC_TSMC_MONTHLY_REVENUE"
       ],
       "history_months": 24,
-      "retrieved_at": "2026-05-27T15:32:11+08:00"
+      "retrieved_at": "2026-12-13T17:19:28+08:00"
     },
     "quarterly_results": {
       "status": "latest_available",
@@ -2076,28 +2076,28 @@ window.TSMC_DASHBOARD_DATA = {
       "name": "TWSE 三大法人買賣超日報",
       "type": "public_stock_price",
       "url": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
-      "retrieved_at": "2026-12-12"
+      "retrieved_at": "2026-12-13"
     },
     {
       "id": "SRC_MOPS_T05ST01",
       "name": "MOPS 歷史重大訊息",
       "type": "official_mops",
       "url": "https://mops.twse.com.tw/mops/web/t05st01",
-      "retrieved_at": "2026-12-12"
+      "retrieved_at": "2026-12-13"
     },
     {
       "id": "SRC_TSMC_MONTHLY_REVENUE",
       "name": "TSMC Investor Relations - Monthly Revenue",
       "type": "official",
       "url": "https://investor.tsmc.com/english/monthly-revenue",
-      "retrieved_at": "2026-12-12"
+      "retrieved_at": "2026-12-13"
     },
     {
       "id": "SRC_SHEET_a40af467b8",
       "name": "MOPS 人工登錄重大訊息",
       "type": "google_sheet_mops",
       "url": "https://mops.twse.com.tw/mops/#/web/t05st01",
-      "retrieved_at": "2026-12-12"
+      "retrieved_at": "2026-12-13"
     }
   ],
   "mops_material_info": {
@@ -2215,7 +2215,7 @@ window.TSMC_DASHBOARD_DATA = {
     ],
     "source_id": "SRC_MOPS_T05ST01",
     "source_url": "https://mops.twse.com.tw/mops/web/t05st01",
-    "retrieved_at": "2026-12-12T19:34:05+08:00",
+    "retrieved_at": "2026-12-13T17:19:36+08:00",
     "entry_mode": "google_sheet_manual",
     "error": ""
   }
